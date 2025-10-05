@@ -1,0 +1,129 @@
+<head><style>.LGLeeN-keyboard-shortcuts-view{display:-webkit-box;display:-webkit-flex;display:-moz-box;display:-ms-flexbox;display:flex}.LGLeeN-keyboard-shortcuts-view table,.LGLeeN-keyboard-shortcuts-view tbody,.LGLeeN-keyboard-shortcuts-view td,.LGLeeN-keyboard-shortcuts-view tr{background:inherit;border:none;margin:0;padding:0}.LGLeeN-keyboard-shortcuts-view table{display:table}.LGLeeN-keyboard-shortcuts-view tr{display:table-row}.LGLeeN-keyboard-shortcuts-view td{-moz-box-sizing:border-box;box-sizing:border-box;display:table-cell;color:light-dark(#000,#fff);padding:6px;vertical-align:middle;white-space:nowrap}.LGLeeN-keyboard-shortcuts-view td:first-child{text-align:end}.LGLeeN-keyboard-shortcuts-view td kbd{background-color:light-dark(#e8eaed,#3c4043);border-radius:2px;border:none;-moz-box-sizing:border-box;box-sizing:border-box;color:inherit;display:inline-block;font-family:Google Sans Text,Roboto,Arial,sans-serif;line-height:16px;margin:0 2px;min-height:20px;min-width:20px;padding:2px 4px;position:relative;text-align:center}
+</style><style>.gm-control-active>img{-webkit-box-sizing:content-box;box-sizing:content-box;display:none;left:50%;pointer-events:none;position:absolute;top:50%;-webkit-transform:translate(-50%,-50%);-ms-transform:translate(-50%,-50%);transform:translate(-50%,-50%)}.gm-control-active>img:nth-child(1){display:block}.gm-control-active:focus>img:nth-child(1),.gm-control-active:hover>img:nth-child(1),.gm-control-active:active>img:nth-child(1),.gm-control-active:disabled>img:nth-child(1){display:none}.gm-control-active:focus>img:nth-child(2),.gm-control-active:hover>img:nth-child(2){display:block}.gm-control-active:active>img:nth-child(3){display:block}.gm-control-active:disabled>img:nth-child(4){display:block}sentinel{}
+</style><link type="text/css" rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Google+Sans:400,500,700|Google+Sans+Text:400,500,700&amp;lang=en"><link type="text/css" rel="stylesheet" href="https://fonts.googleapis.com/css?family=Google+Sans+Text:400&amp;text=%E2%86%90%E2%86%92%E2%86%91%E2%86%93&amp;lang=en"><style>.gm-style .gm-style-cc a,.gm-style .gm-style-cc button,.gm-style .gm-style-cc span,.gm-style .gm-style-mtc div{font-size:10px;-webkit-box-sizing:border-box;box-sizing:border-box}.gm-style .gm-style-cc a,.gm-style .gm-style-cc button,.gm-style .gm-style-cc span{outline-offset:3px}sentinel{}
+</style><style>@media print {  .gm-style .gmnoprint, .gmnoprint {    display:none  }}@media screen {  .gm-style .gmnoscreen, .gmnoscreen {    display:none  }}</style><style>.gm-style-moc{background-color:rgba(0,0,0,.59);pointer-events:none;text-align:center;-webkit-transition:opacity ease-in-out;transition:opacity ease-in-out}.gm-style-mot{color:white;font-family:Roboto,Arial,sans-serif;font-size:22px;margin:0;position:relative;top:50%;transform:translateY(-50%);-webkit-transform:translateY(-50%);-ms-transform:translateY(-50%)}sentinel{}
+</style><style>.gm-style img{max-width: none;}.gm-style {font: 400 11px Roboto, Arial, sans-serif; text-decoration: none;}</style><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ==">
+      
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<meta http-equiv="x-ua-compatible" content="ie=edge">
+	<title>Hours &amp; Location | The OG Denver in McGregor Square</title>
+	<!-- Powered by BentoBox http://getbento.com -->
+	<!--
+	___ ___ _  _ _____ ___  ___  _____  __
+	| _ ) __| \| |_   _/ _ \| _ )/ _ \ \/ /
+	| _ \ _|| .` | | || (_) | _ \ (_) >  <
+	|___/___|_|\_| |_| \___/|___/\___/_/\_\
+
+	-->
+		<meta name="keywords" content="Comforts, Classics, Curiosities, Classic Diner Favorites, Denver, Colorado">
+		<meta name="description" content="Visit The OG Denver in McGregor Square at 1600 20th St. Open Tuesday - Sunday 3 - 9 PM.">
+		<link rel="icon" href="https://media-cdn.getbento.com/accounts/3c10e657dc5f2aa01b55394e8376688a/media/images/60808fav-icon.png">
+	<link rel="canonical" href="https://www.theogdenver.com/location/the-og-denver/">
+	<meta name="Revisit-After" content="5 Days">
+	<meta name="Distribution" content="Global">
+	<meta name="Rating" content="General">
+		<meta property="og:site_name" content="The Original Denver | American Restaurant in Denver, CO">
+		<meta property="og:title" content="Hours &amp; Location | The OG Denver in McGregor Square">
+		<meta property="og:type" content="article">
+		<meta property="og:url" content="https://www.theogdenver.com/location/the-og-denver/">
+			<meta property="og:description" content="Visit The OG Denver in McGregor Square at 1600 20th St. Open Tuesday - Sunday 3 - 9 PM.">
+			<meta property="og:image" content="https://images.getbento.com/accounts/3c10e657dc5f2aa01b55394e8376688a/media/images/777950007-From-the-Hip-Photo.jpg?w=1200&amp;fit=crop&amp;auto=compress,format&amp;cs=origin&amp;h=600">
+		<meta name="twitter:card" content="summary_large_image">
+		<meta name="twitter:title" content="Hours &amp; Location | The OG Denver in McGregor Square">
+			<meta name="twitter:description" content="Visit The OG Denver in McGregor Square at 1600 20th St. Open Tuesday - Sunday 3 - 9 PM.">
+			<meta name="twitter:image" content="https://images.getbento.com/accounts/3c10e657dc5f2aa01b55394e8376688a/media/images/777950007-From-the-Hip-Photo.jpg?w=1200&amp;fit=crop&amp;auto=compress,format&amp;cs=origin&amp;h=600">
+
+	<link rel="preconnect" href="https://widgets.resy.com" crossorigin="">
+	<link rel="preconnect" href="https://theme-assets.getbento.com" async="" crossorigin="">
+	<link rel="preconnect" href="https://www.gstatic.com" crossorigin="">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+	<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="">
+	<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin="">
+	
+		<link rel="preload" as="image" href="https://images.getbento.com/accounts/3c10e657dc5f2aa01b55394e8376688a/media/images/850Logo_primary.png" fetchpriority="high"> 
+	
+
+	
+	
+	
+	
+	<script async="" src="//assets-cdn.getbento.com/static/analytics/js/snowplow-3.1.6.min.js"></script><script async="" src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCxtTPdJqQMOwjsbKBO3adqPGzBR1MgC5g&amp;&amp;libraries=places&amp;callback=initGMaps"></script><script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/Jv8jlA-BQE5JD6rA-h_iqNH2/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-Favr7vFIBo/+ruj/aVntsNMFZCKhrSm5l7oEO+HHTCa4qjhPlnHiz0CxvTwXMoTZ"></script><script async="" src="https://origin-secure-prod-radware.getbento.com/18f5227b-e27b-445a-a53f-f845fbe69b40/stormcaster.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-WNH76ZF"></script><script async="" src="https://connect.facebook.net/en_US/fbevents.js"></script><script src="https://wsv3cdn.audioeye.com/bootstrap.js?h=31e725c2f4ca55b1b2fcbae65ca450d0"></script><script async="" crossorigin="anonymous" src="https://wsv3cdn.audioeye.com/v2/scripts/loader.js?h=31e725c2f4ca55b1b2fcbae65ca450d0&amp;lang=en-US&amp;cb=2025-10-02"></script>
+	
+	
+	
+	
+	<script type="text/javascript" src="https://theme-assets.getbento.com/sensei/1e27e00.sensei/assets/js/head.min.js"></script>
+
+	
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300%7CCabin:700&amp;display=swap" media="all"><script type="text/javascript">
+			WebFont.load({  google: { families: ["Roboto:300", "Cabin:700&display=swap"] }});
+		</script>
+			<noscript>
+			    <style type="text/css">
+			    	<link href="https://fonts.googleapis.com/css?family=Roboto:300|Cabin:700&display=swap&display=swap" rel="stylesheet" type="text/css">
+			    </style>
+			</noscript>
+	
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="//assets-cdn-refresh.getbento.com/stylesheet/theogdenver-v2-copy/1/scss/main.2370c2289611b3b02ff82b79af966d41.scss">
+	<script type="text/javascript">
+	    Modernizr.addTest("maybemobile", function(){ return (Modernizr.touchevents && Modernizr.mq("only screen and (max-width: 768px)")) ? true : false; });
+	</script>
+
+  
+  
+
+  
+  
+  <script>
+	  !function(f,b,e,v,n,t,s)
+	  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+	  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+	  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+	  n.queue=[];t=b.createElement(e);t.async=!0;
+	  t.src=v;s=b.getElementsByTagName(e)[0];
+	  s.parentNode.insertBefore(t,s)}(window, document,'script',
+	  'https://connect.facebook.net/en_US/fbevents.js');
+	  fbq('init', '2113845388670333');
+	  fbq('track', 'PageView');
+	</script>
+	<noscript>
+		<img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2113845388670333&ev=PageView&noscript=1"/>
+	</noscript>
+	
+	
+	
+			<script src="https://www.googletagmanager.com/gtag/js?id=G-1DRYE6WPJE&amp;l=newGADatalayer" async=""></script>
+			<script>
+				window.newGADatalayer = window.newGADatalayer || [];
+				function gtag4(){newGADatalayer.push(arguments);}
+				gtag4('js', new Date());
+				gtag4('config', 'G-1DRYE6WPJE');
+			</script>
+	
+		<script defer="" src="https://www.google.com/recaptcha/api.js?render=6LcM_jgpAAAAALjf-oyMP7LJ4JR0YVdXJBSk5XMm"></script>
+	
+
+	
+	
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-WNH76ZF');
+	</script>
+	
+	
+	<script type="text/javascript">
+			window.Sensei = { settings: { store: { enabled: false, cart_quantity: null }, gmaps: { apikey: "AIzaSyCxtTPdJqQMOwjsbKBO3adqPGzBR1MgC5g", styles: [ { "featureType": "all", "elementType": "labels.text.fill", "stylers": [ { "saturation": "0" }, { "color": "#a1a195" }, { "lightness": "0" } ] }, { "featureType": "all", "elementType": "labels.text.stroke", "stylers": [ { "visibility": "on" }, { "color": "#fefef8" }, { "lightness": "0" }, { "gamma": "1" } ] }, { "featureType": "all", "elementType": "labels.icon", "stylers": [ { "visibility": "off" } ] }, { "featureType": "administrative", "elementType": "geometry.fill", "stylers": [ { "lightness": 20 }, { "color": "#ebebdf" } ] }, { "featureType": "administrative", "elementType": "geometry.stroke", "stylers": [ { "lightness": 17 }, { "weight": 1.2 } ] }, { "featureType": "administrative.country", "elementType": "labels.text.fill", "stylers": [ { "color": "#808077" }, { "saturation": "0" } ] }, { "featureType": "administrative.province", "elementType": "labels.text.fill", "stylers": [ { "color": "#808077" } ] }, { "featureType": "administrative.locality", "elementType": "labels.text.fill", "stylers": [ { "color": "#808077" } ] }, { "featureType": "landscape", "elementType": "geometry", "stylers": [ { "color": "#f4f4e8" }, { "lightness": "0" }, { "gamma": "1" } ] }, { "featureType": "poi", "elementType": "geometry", "stylers": [ { "color": "#ebebdf" }, { "lightness": "0" }, { "gamma": "1.00" } ] }, { "featureType": "road", "elementType": "geometry.fill", "stylers": [ { "color": "#fefef8" } ] }, { "featureType": "road.highway", "elementType": "geometry.stroke", "stylers": [ { "lightness": 29 }, { "weight": 0.2 }, { "visibility": "off" } ] }, { "featureType": "transit", "elementType": "geometry", "stylers": [ { "color": "#ebebdf" } ] }, { "featureType": "water", "elementType": "geometry", "stylers": [ { "color": "#deded3" }, { "lightness": 17 } ] } ], icon: "https://images.getbento.com/accounts/3f36e5381aea5a5d231d61af7776a948/media/images/10140og_map.png", mobile_icon: "https%3A//images.getbento.com/accounts/3f36e5381aea5a5d231d61af7776a948/media/images/10140og_map.png%3Fw%3D50%26fit%3Dmax%26auto%3Dcompress%2Cformat%26cs%3Dorigin" }, recaptcha_v3:{ enabled: true, site_key: "6LcM_jgpAAAAALjf-oyMP7LJ4JR0YVdXJBSk5XMm" }, galleries: { autoplay: false, fade: true }, heros: { autoplay_galleries: true }, srcset_enabled: false }, modernizr: window.Modernizr }; /* Slider dots */ window.Sensei.settings.galleries.dots = true; window.Sensei.settings.galleries.arrows = false; /* Slider speed */ window.Sensei.settings.galleries.autoplaySpeed = 3000; window.Sensei.settings.galleries.speed = 2000; document.addEventListener('DOMContentLoaded', function() { var hasClass, addClass, removeClass; if ('classList' in document.documentElement) { hasClass = function (el, className) { return el.classList.contains(className); }; addClass = function (el, className) { el.classList.add(className); }; removeClass = function (el, className) { el.classList.remove(className); }; } else { hasClass = function (el, className) { return new RegExp('\\b'+ className+'\\b').test(el.className); }; addClass = function (el, className) { if (!hasClass(el, className)) { el.className += ' ' + className; } }; removeClass = function (el, className) { el.className = el.className.replace(new RegExp('\\b'+ className+'\\b', 'g'), ''); }; } var allCSplits = Array.from(document.getElementsByClassName('c-split')); allCSplits.forEach(function(cSplit, cSplitIndex, cSplitList) { addClass(cSplit, "c-split-" + (cSplitIndex + 1)); if(cSplitIndex % 2 == 0 ) { addClass(cSplit, "c-split-odd"); } else { addClass(cSplit, "c-split-even"); } if(Object.is(cSplitList.length - 1, cSplitIndex)) { addClass(cSplit, "c-split-last"); } }); var oneColTexts = Array.from(document.getElementsByClassName('c-one-col--text')); oneColTexts.forEach(function(oneColText, oneColTextIndex, oneColTextList) { addClass(oneColText, "c-one-col-" + (oneColTextIndex + 1)); if(oneColTextIndex % 2 == 0 ) { addClass(oneColText, "c-one-col-odd"); } else { addClass(oneColText, "c-one-col-even"); } if(Object.is(oneColTextList.length - 1, oneColTextIndex)) { addClass(oneColText, "c-one-col-last"); } }); }, false); </script> <meta name="facebook-domain-verification" content="570ppbrpizzxhrgpsf9bqv77pd4l7v">  <!-- Global site tag (gtag.js) - Google Analytics --> <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-7JQLPGCVN8"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-7JQLPGCVN8'); </script>
+	
+  
+	<!--[if lt IE 9]>
+	    <script type="text/javascript" src="https://theme-assets.getbento.com/sensei/1e27e00.sensei/assets/assets/js/ltie9.min.js "></script>
+	<![endif] -->
+
+      
+	
+	<script type="application/ld+json">{"@context": "http://schema.org", "@type": "FoodEstablishment", "@id": "https://www.theogdenver.com/location/the-og-denver/#foodestablishment", "mainEntityOfPage": "https://www.theogdenver.com/location/the-og-denver/"}</script>
+		
+
+
+      
+    <script>var __uzdbm_1 = "86088ea6-dd43-4595-be6f-7d97f8dcc39a";var __uzdbm_2 = "OWQxMTljZDAtZDZ5aS00Y2VhLTg0ZmYtMGUxMmQ3Mzk0ZGQwJDEzLjIyMC44Mi45NA==";var __uzdbm_3 = "";var __uzdbm_4 = "false";var __uzdbm_5 = "";var __uzdbm_6 = "";var __uzdbm_7 = "";</script> <script>   (function (w, d, e, u, c, g, a, b) {     w["SSJSConnectorObj"] = w["SSJSConnectorObj"] || {       ss_cid: c,       domain_info: "auto",     };     w[g] = function (i, j) {       w["SSJSConnectorObj"][i] = j;     };     a = d.createElement(e);     a.async = true;     if (       navigator.userAgent.indexOf('MSIE') !== -1 ||       navigator.appVersion.indexOf('Trident/') > -1     ) {       u = u.replace("/advanced/", "/advanced/ie/");     }     a.src = u;     b = d.getElementsByTagName(e)[0];     b.parentNode.insertBefore(a, b);   })(     window, document, "script", "https://origin-secure-prod-radware.getbento.com/18f5227b-e27b-445a-a53f-f845fbe69b40/stormcaster.js", "d6yk", "ssConf"   );   ssConf("c1", "https://origin-secure-prod-radware.getbento.com");   ssConf("c3", "c99a4269-161c-4242-a3f0-28d44fa6ce24");   ssConf("au", "origin-secure-prod-radware.getbento.com");   ssConf("cu", "validate.perfdrive.com, ssc"); </script><link rel="stylesheet" type="text/css" href="https://wsv3cdn.audioeye.com/static-scripts/v2/2025-10-02/compliance.css"><link rel="stylesheet" type="text/css" href="https://wsv3cdn.audioeye.com/static-scripts/v2/2025-10-02/fullCSS.bundle.css"><style id="mobi-footer-css">.has-mobi-footer .site-content:after { height: 44.85px; }</style><style data-styled="active" data-styled-version="5.3.11"></style><script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/62/8d/common.js"></script><script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/62/8d/util.js"></script><script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/62/8d/map.js"></script><script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/62/8d/marker.js"></script><script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/62/8d/log.js"></script><script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/62/8d/onion.js"></script><script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/62/8d/controls.js"></script></head>
